@@ -40,6 +40,6 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#20` | Events Project Board | https://github.com/orgs/Colorado-Startups/projects/20 |
-| `Done` | `#1` Aggregator + Eventus MCP · `PR #4` 6-region sync | https://github.com/Colorado-Startups/events/issues/1 |
+| `Done` | `#1` Aggregator + Eventus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/events/issues/1 |
 | `Next` | `#6` `WEBSITE_SYNC_TOKEN` auto-PR · `PR #3` Dependabot | https://github.com/Colorado-Startups/events/issues/6 |
 | `Ideas` | `#7` Expand feeds for 3 new `.co` corridors | https://github.com/Colorado-Startups/events/issues/7 |
