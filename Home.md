@@ -43,3 +43,10 @@ flowchart LR
 | `Done` | `#1` Aggregator + Eventus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/events/issues/1 |
 | `Next` | `#6` `WEBSITE_SYNC_TOKEN` auto-PR · `PR #3` Dependabot | https://github.com/Colorado-Startups/events/issues/6 |
 | `Ideas` | `#7` Expand feeds for 3 new `.co` corridors | https://github.com/Colorado-Startups/events/issues/7 |
+
+## 🔄 2026-12-10 Master Plan Sync
+
+| Surface | State | Trackers |
+| --- | --- | --- |
+| Live Hub Integration | Tab #4 (`Events`) leads `/event-calendar/` cleanly with a single deduplicated filterable `EventList` fed by Eventus MCP. | [`Project #20`](https://github.com/orgs/Colorado-Startups/projects/20) · [Issues](https://github.com/Colorado-Startups/events/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
