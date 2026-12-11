@@ -17,8 +17,10 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Sync cadence | Every `6` hours (`sync.yml`) |
+| Sync cadence | Every `6` hours (`sync.yml` + Worker `scheduled()`) |
+| Sources & events | `28` curated Colorado feeds (`22` aggregated events, `0` failed feeds) |
 | Calendar channels | `3` (Google, Apple `webcal://`, Outlook) |
+| Product blueprint | [`blueprints/eventus.yaml`](https://github.com/Colorado-Startups/events/blob/main/blueprints/eventus.yaml) · [`docs/EVENTUS_APP.md`](https://github.com/Colorado-Startups/events/blob/main/docs/EVENTUS_APP.md) (`$99` Eventus App, `$0` Cloudflare Worker) |
 | Live feed | `https://coloradostartups.org/calendar.ics` |
 | Web hub | `https://coloradostartups.org/event-calendar/` |
 | Named MCP | `https://coloradostartups.org/mcp/eventus` |
@@ -40,13 +42,12 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#20` | Events Project Board | https://github.com/orgs/Colorado-Startups/projects/20 |
-| `Done` | `#1` Aggregator + Eventus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/events/issues/1 |
+| `Done` | [`#9`](https://github.com/Colorado-Startups/events/pull/9) (`dd6efa4`) Expanded 3-corridor feeds (`#7` closed) + Eventus App Worker & blueprint (`#8` closed) · `#1` · `PR #4` · `#5` | https://github.com/orgs/Colorado-Startups/projects/20 |
 | `Next` | `#6` `WEBSITE_SYNC_TOKEN` auto-PR · `PR #3` Dependabot | https://github.com/Colorado-Startups/events/issues/6 |
-| `Ideas` | `#7` Expand feeds for 3 new `.co` corridors | https://github.com/Colorado-Startups/events/issues/7 |
 
-## 🔄 2026-12-10 Master Plan Sync
+## 🔄 Ecosystem Sync
 
 | Surface | State | Trackers |
 | --- | --- | --- |
-| Live Hub Integration | Tab #4 (`Events`) leads `/event-calendar/` cleanly with a single deduplicated filterable `EventList` fed by Eventus MCP. | [`Project #20`](https://github.com/orgs/Colorado-Startups/projects/20) · [Issues](https://github.com/Colorado-Startups/events/issues) |
-| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
+| Live Hub Integration | Tab #4 (`Events`) leads `/event-calendar/` cleanly with a single deduplicated filterable `EventList` fed by Eventus MCP (`/mcp` + pure `mcp/core.mjs`). | [`Project #20`](https://github.com/orgs/Colorado-Startups/projects/20) · [Issues](https://github.com/Colorado-Startups/events/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |

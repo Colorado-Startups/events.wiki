@@ -14,3 +14,4 @@
 - [🪙 Startup Credits](https://github.com/Colorado-Startups/startup-credits/wiki)
 - [🚀 Startup Leaderboard](https://github.com/Colorado-Startups/startup-leaderboard/wiki)
 - [💎 Investor Leaderboard](https://github.com/Colorado-Startups/investor-leaderboard/wiki)
+- [🏰 Guildalf Community](https://github.com/Colorado-Startups/guildalf/wiki)
