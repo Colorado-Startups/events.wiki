@@ -2,9 +2,10 @@
 
 ```mermaid
 flowchart LR
-  ENG["Colorado-Startups/calendriel<br/>product.lock + bump.yml"] -->|"6h Action + Pin"| P["Parse + Dedup<br/>28 Feeds + Colorado Geo Filter"]
-  P --> W["coloradostartups.org<br/>/event-calendar/ + /calendar.ics"]
-  P --> M["Calendriel MCP (/mcp/calendriel)<br/>+ /mcp/eventus alias"]
+  ENG["Colorado-Startups/calendriel<br/>product.lock + bump.yml"] -->|"6h sync.yml"| P["28 Feeds + Colorado Geo Filter"]
+  P --> GP["OIDC GitHub Pages<br/>colorado-startups.github.io/events/"]
+  GP --> W["Website sync-hub.mjs + gate<br/>coloradostartups.org/event-calendar/"]
+  W --> M["Calendriel MCP (/mcp/calendriel)<br/>+ /mcp/eventus alias"]
 ```
 
 ## KPIs
@@ -12,7 +13,8 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Upstream engine | [`Colorado-Startups/calendriel`](https://github.com/Colorado-Startups/calendriel) (`product.lock`) |
-| Sync cadence | Every `6` hours (`sync.yml` + `bump.yml`) |
+| Sync cadence | Every `6` hours (`sync.yml` + `bump.yml`, zero-PAT OIDC GitHub Pages) |
+| Live Pages JSON | `https://colorado-startups.github.io/events/events.json` (`HTTP 200`, `125` live events) |
 | Sources & events | `28` curated Colorado feeds (`22` offline events) |
 | Calendar channels | `3` (Google, Apple `webcal://`, Outlook) |
 | Customer blueprint | [`blueprints/calendriel.yaml`](https://github.com/Colorado-Startups/events/blob/main/blueprints/calendriel.yaml) |
@@ -33,10 +35,11 @@ flowchart LR
 | `calendar_subscribe_links` | One-click Google, Apple, and Outlook subscribe URLs |
 | `event_details` | Public details for one event by id |
 
-## Board #20 & Trackers
+## Board #20 & Next Session Handoff (Ordered by Priority)
 
-| State | Item | Link |
-| --- | --- | --- |
-| Board `#20` | Events Project Board | https://github.com/orgs/Colorado-Startups/projects/20 |
-| `Done` | `#10` (`#12`) Customer #1 `product.lock` + `blueprints/calendriel.yaml` + `bump.yml` + Apache-2.0; `#11` TypeScript `tools/checks.ts` & doc consolidation | https://github.com/orgs/Colorado-Startups/projects/20 |
-| `Next` | `#6` `WEBSITE_SYNC_TOKEN` auto-PR (`sync.yml`) | https://github.com/Colorado-Startups/events/issues/6 |
+| Priority | State | Item | Link |
+| :---: | :---: | --- | --- |
+| `P1` | `Next` | `#15` Optional: Configure `WEBSITE_DEPLOY_HOOK` for 6h Cloudflare Workers rebuilds | https://github.com/Colorado-Startups/events/issues/15 |
+| `P2` | `Next` | `#3` Dependabot GitHub Actions pin bump (`dependabot`) | https://github.com/Colorado-Startups/events/pull/3 |
+| `P0` | `Done` | `#1`, `#10` (`#12`), `#14`: Calendriel engine pin + zero-PAT OIDC GitHub Pages sync | https://github.com/orgs/Colorado-Startups/projects/20 |
+| `P1` | `Done` | `#4`, `#5`, `#6` (superseded by `#14`), `#8`, `#11` (`#13`): Regions, Wiki, TypeScript checks | https://github.com/orgs/Colorado-Startups/projects/20 |
