@@ -14,7 +14,7 @@ flowchart LR
 | --- | --- |
 | Upstream engine | [`Colorado-Startups/calendriel`](https://github.com/Colorado-Startups/calendriel) (`product.lock`) |
 | Sync cadence | Every `6` hours (`sync.yml` + `bump.yml`, zero-PAT OIDC GitHub Pages) |
-| Live Pages JSON | `https://colorado-startups.github.io/events/events.json` (`HTTP 200`, `125` live events) |
+| Live JSON & Website | `https://colorado-startups.github.io/events/events.json` (`HTTP 200`) + `venue-geo.json` (`69` upcoming events mapped on `coloradostartups.org`) |
 | Sources & events | `28` curated Colorado feeds (`22` offline events) |
 | Calendar channels | `3` (Google, Apple `webcal://`, Outlook) |
 | Customer blueprint | [`blueprints/calendriel.yaml`](https://github.com/Colorado-Startups/events/blob/main/blueprints/calendriel.yaml) |
