@@ -14,7 +14,7 @@ flowchart LR
 | --- | --- |
 | Upstream engine | [`Colorado-Startups/calendriel`](https://github.com/Colorado-Startups/calendriel) (`product.lock`) |
 | Sync cadence | Every `6` hours (`sync.yml` + `bump.yml`, zero-PAT OIDC GitHub Pages) |
-| Live JSON & Website | `https://colorado-startups.github.io/events/events.json` (`HTTP 200`) + `venue-geo.json` (`69` upcoming events mapped on `coloradostartups.org`) |
+| Live JSON & Website | `https://colorado-startups.github.io/events/events.json` (`HTTP 200`) + `venue-geo.json` (`68` upcoming events, `56` street-geocoded with 5 venues added in [`PR #20`](https://github.com/Colorado-Startups/events/pull/20)) |
 | Sources & events | `28` curated Colorado feeds (`22` offline events) |
 | Calendar channels | `3` (Google, Apple `webcal://`, Outlook) |
 | Customer blueprint | [`blueprints/calendriel.yaml`](https://github.com/Colorado-Startups/events/blob/main/blueprints/calendriel.yaml) |
@@ -39,7 +39,7 @@ flowchart LR
 
 | Priority | State | Item | Link |
 | :---: | :---: | --- | --- |
-| `P1` | `Next` | `#15` Optional: Configure `WEBSITE_DEPLOY_HOOK` for 6h Cloudflare Workers rebuilds | https://github.com/Colorado-Startups/events/issues/15 |
-| `P2` | `Next` | `#3` Dependabot GitHub Actions pin bump (`dependabot`) | https://github.com/Colorado-Startups/events/pull/3 |
-| `P0` | `Done` | `#1`, `#10` (`#12`), `#14`: Calendriel engine pin + zero-PAT OIDC GitHub Pages sync | https://github.com/orgs/Colorado-Startups/projects/20 |
-| `P1` | `Done` | `#4`, `#5`, `#6` (superseded by `#14`), `#8`, `#11` (`#13`): Regions, Wiki, TypeScript checks | https://github.com/orgs/Colorado-Startups/projects/20 |
+| `P1` | `Done` | `#20`: Verified physical Colorado venues in `venue-geo.json` + shared `sync-hub.mjs` enrichment | [`PR #20`](https://github.com/Colorado-Startups/events/pull/20) |
+| `P1` | `Done` | `#15` (`website#288` `CLOUDFLARE_DEPLOY_HOOK` 6h auto-rebuild live) & `#3`/`#19` Dependabot | [Project #20](https://github.com/orgs/Colorado-Startups/projects/20) |
+| `P0` | `Done` | `#1`, `#10` (`#12`), `#14`: Calendriel engine pin + zero-PAT OIDC GitHub Pages sync | [Project #20](https://github.com/orgs/Colorado-Startups/projects/20) |
+| `P1` | `Done` | `#4`, `#5`, `#6` (superseded by `#14`), `#8`, `#11` (`#13`): Regions, Wiki, TypeScript checks (`0` open issues) | [Project #20](https://github.com/orgs/Colorado-Startups/projects/20) |
