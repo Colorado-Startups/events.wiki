@@ -39,6 +39,7 @@ flowchart LR
 
 | Priority | State | Item | Link |
 | :---: | :---: | --- | --- |
+| `P1` | `Done` | Hero Agents rename (Brand Decision 147, [`brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0)): Eventus & Calendriel disclosed as AI-powered Hero Agents (`server.json` `v1.0.2`) | [`PR #26`](https://github.com/Colorado-Startups/events/pull/26) |
 | `P1` | `Done` | `#20`: Verified physical Colorado venues in `venue-geo.json` + shared `sync-hub.mjs` enrichment | [`PR #20`](https://github.com/Colorado-Startups/events/pull/20) |
 | `P1` | `Done` | `#15` (`website#288` `CLOUDFLARE_DEPLOY_HOOK` 6h auto-rebuild live) & `#3`/`#19` Dependabot | [Project #20](https://github.com/orgs/Colorado-Startups/projects/20) |
 | `P0` | `Done` | `#1`, `#10` (`#12`), `#14`: Calendriel engine pin + zero-PAT OIDC GitHub Pages sync | [Project #20](https://github.com/orgs/Colorado-Startups/projects/20) |
